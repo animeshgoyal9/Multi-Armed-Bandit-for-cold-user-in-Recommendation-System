@@ -1,0 +1,47 @@
+{
+  "epsilon_greedy": {
+    "cum_reward@5": 4.051,
+    "cum_reward@10": 8.115,
+    "cum_reward@20": 15.895,
+    "mean_reward@20": 0.795
+  },
+  "oracle": {
+    "cum_reward@5": 4.867,
+    "cum_reward@10": 9.511,
+    "cum_reward@20": 18.06,
+    "mean_reward@20": 0.903
+  },
+  "popularity": {
+    "cum_reward@5": 4.095,
+    "cum_reward@10": 8.151,
+    "cum_reward@20": 15.898,
+    "mean_reward@20": 0.795
+  },
+  "random": {
+    "cum_reward@5": 4.068,
+    "cum_reward@10": 8.063,
+    "cum_reward@20": 15.812,
+    "mean_reward@20": 0.791
+  },
+  "thompson": {
+    "cum_reward@5": 4.064,
+    "cum_reward@10": 8.072,
+    "cum_reward@20": 15.847,
+    "mean_reward@20": 0.792
+  },
+  "ucb1": {
+    "cum_reward@5": 4.051,
+    "cum_reward@10": 8.066,
+    "cum_reward@20": 15.833,
+    "mean_reward@20": 0.792
+  },
+  "_meta": {
+    "horizon": 20,
+    "n_seeds": 5,
+    "n_episodes_per_policy": 850,
+    "train_users": 427,
+    "cold_users": 183,
+    "items": 1297,
+    "clusters": 5
+  }
+}
