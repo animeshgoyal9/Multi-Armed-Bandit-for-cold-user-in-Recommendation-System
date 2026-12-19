@@ -6,6 +6,10 @@ first few ratings. MovieLens (ml-latest-small), 5 taste clusters.
 
 Original write-up: https://towardsdatascience.com/solving-cold-user-problem-for-recommendation-system-using-multi-armed-bandit-d36e42fe8d44
 
+![How it works](results/how_it_works.svg)
+
+![Cluster taste profiles](results/cluster_taste_profiles.svg)
+
 ## Results (honest version)
 
 427 training users, 183 held-out cold users, 1,297 movies, horizon = first
@@ -21,6 +25,8 @@ Original write-up: https://towardsdatascience.com/solving-cold-user-problem-for-
 | Random arm | 4.068 | 8.063 | 15.812 | 0.791 |
 
 ![Cumulative reward](results/cumulative_reward.svg)
+
+![Oracle gap](results/oracle_gap.svg)
 
 **Finding:** with a correct evaluation, the bandits beat random arm
 selection but only *tie* the popularity baseline over 20 recommendations.
